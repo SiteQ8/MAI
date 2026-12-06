@@ -113,7 +113,7 @@ All companies are **real Kuwait water brands** with demo product data:
 ### Cart & Checkout
 - **Cart management**: Quantities, remove items
 - **Promo codes**: `MAI10` (10%), `FIRST` (15%), `WATER50`, `SUMMER`
-- **Payment:** 🏧 KNET · 💳 Credit Card ·  Apple Pay · 💵 Cash on Delivery
+- **Payment:** 🏧 Debit card · 💳 Credit Card ·  Apple Pay · 💵 Cash on Delivery
 - **Points preview**: See points you'll earn before ordering
 - **Delivery address**: Saved addresses
 - **Order summary**: Itemized with delivery fee and discounts
@@ -157,7 +157,7 @@ All companies are **real Kuwait water brands** with demo product data:
 
 | Method | Icon | Description |
 |--------|------|-------------|
-| KNET | 🏧 | Kuwait's national debit card network |
+| Debit card | 🏧 | The national debit card network |
 | Credit Card | 💳 | Visa, Mastercard |
 | Apple Pay |  | One-tap mobile payment |
 | Cash on Delivery | 💵 | Pay the driver |

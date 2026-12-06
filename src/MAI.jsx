@@ -15,7 +15,7 @@ const T = {
     goldMember: 'عضو ذهبي', silverMember: 'عضو فضي', bronzeMember: 'عضو برونزي',
     editProfile: 'تعديل الحساب', myAddresses: 'عناويني', notifications: 'الإشعارات',
     helpCenter: 'مركز المساعدة', language: 'English', logout: 'تسجيل الخروج',
-    paymentMethod: 'طريقة الدفع', creditCard: 'بطاقة ائتمان', knet: 'كي نت',
+    paymentMethod: 'طريقة الدفع', creditCard: 'بطاقة ائتمان', debitCard: 'بطاقة السحب الآلي',
     cashOnDelivery: 'الدفع عند الاستلام', applePay: 'Apple Pay',
     deliveryAddress: 'عنوان التوصيل', placeOrder: 'تأكيد الطلب',
     orderPlaced: 'تم الطلب بنجاح!', orderTracking: 'سيتم التوصيل خلال ٣٠-٤٥ دقيقة',
@@ -48,7 +48,7 @@ const T = {
     goldMember: 'Gold Member', silverMember: 'Silver Member', bronzeMember: 'Bronze Member',
     editProfile: 'Edit Profile', myAddresses: 'My Addresses', notifications: 'Notifications',
     helpCenter: 'Help Center', language: 'العربية', logout: 'Log Out',
-    paymentMethod: 'Payment Method', creditCard: 'Credit Card', knet: 'KNET',
+    paymentMethod: 'Payment Method', creditCard: 'Credit Card', debitCard: 'Debit card',
     cashOnDelivery: 'Cash on Delivery', applePay: 'Apple Pay',
     deliveryAddress: 'Delivery Address', placeOrder: 'Place Order',
     orderPlaced: 'Order Placed!', orderTracking: 'Delivery in 30-45 minutes',
@@ -297,7 +297,7 @@ export default function MAI() {
   const [showCart, setShowCart] = useState(false);
   const [showCheckout, setShowCheckout] = useState(false);
   const [orderPlaced, setOrderPlaced] = useState(false);
-  const [payMethod, setPayMethod] = useState('knet');
+  const [payMethod, setPayMethod] = useState('debitCard');
   const [promoCode, setPromoCode] = useState('');
   const [promoApplied, setPromoApplied] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -519,7 +519,7 @@ export default function MAI() {
         {/* Payment Method */}
         <div style={{ background: '#fff', borderRadius: 14, padding: 16, marginBottom: 12, boxShadow: '0 1px 6px rgba(0,0,0,.04)' }}>
           <h3 style={{ fontSize: 13, fontWeight: 700, color: '#6b7280', marginBottom: 12 }}>💳 {t.paymentMethod}</h3>
-          {[['knet', '🏧', t.knet], ['creditCard', '💳', t.creditCard], ['applePay', '', t.applePay], ['cashOnDelivery', '💵', t.cashOnDelivery]].map(([id, icon, label]) => (
+          {[['debitCard', '🏧', t.debitCard], ['creditCard', '💳', t.creditCard], ['applePay', '', t.applePay], ['cashOnDelivery', '💵', t.cashOnDelivery]].map(([id, icon, label]) => (
             <div key={id} onClick={() => setPayMethod(id)} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '10px 12px', borderRadius: 10, background: payMethod === id ? '#eff6ff' : '#f9fafb', border: `2px solid ${payMethod === id ? '#3b82f6' : '#f3f4f6'}`, marginBottom: 6, cursor: 'pointer' }}>
               <span style={{ fontSize: 20 }}>{icon}</span>
               <span style={{ fontSize: 14, fontWeight: 600, flex: 1 }}>{label}</span>
