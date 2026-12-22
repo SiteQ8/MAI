@@ -10,7 +10,7 @@ const DEMO = { phone: '+965 9999 9999', pass: 'mai2026' };
 const PROMO = { code: 'MAI10', off: 0.1 };
 const PAY = ['debitCard', 'creditCard', 'applePay', 'cashOnDelivery'];
 const company = (id) => COMPANIES.find((c) => c.id === id);
-const firstLetter = (name) => name.replace(/^مياه /, '').replace(/^(ال|Al )/, '').charAt(0);
+const firstLetter = (name) => name.replace(/^(مياه|فلاتر|متجر) /, '').charAt(0);   // the companies are named after letters
 
 export default function MAI() {
   const [lang, setLang] = useState(() => (new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ar'));
@@ -101,7 +101,7 @@ export default function MAI() {
         <div className="hello">
           <p>{new Date().getHours() < 12 ? t.morning : t.evening}</p>
           <h2>{USER.name[lang]}</h2>
-          <button type="button" className="round" onClick={() => setView('cart')} aria-label={`${t.cart}, ${count(pieces, 'item', lang)}`}>
+          <button type="button" className="round" onClick={() => setView('cart')} aria-label={`${t.cart}${ar ? '،' : ','} ${count(pieces, 'item', lang)}`}>
             <Icon name="cart" />{pieces > 0 && <b>{pieces}</b>}
           </button>
           <label className="search"><Icon name="search" size={20} /><input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t.search} aria-label={t.search} /></label>
@@ -174,7 +174,7 @@ export default function MAI() {
           <div><dt>{t.call}</dt><dd dir="ltr">{c.phone}</dd></div>
           <div><dt>{t.hours}</dt><dd>{c.hours[lang]}</dd></div>
           {(c.areas || c.address) && <div><dt>{c.areas ? t.area : t.address}</dt><dd>{(c.areas || c.address)[lang]}</dd></div>}
-          {c.certs.length > 0 && <div className="wide"><dt>{t.certs}</dt><dd>{c.certs.join(ar ? '، ' : ', ')}</dd></div>}
+          {c.certs.length > 0 && <div className="wide"><dt>{t.certs}</dt><dd>{c.certs.join(ar ? ' و' : ' and ')}</dd></div>}
         </dl>
         {kindsRow(kinds)}
         <ul className="goods">
@@ -182,7 +182,7 @@ export default function MAI() {
             <li key={p.id}>
               <span className="pic"><Icon name={p.cat} size={30} /></span>
               <span className="nm">{p.name[lang]}</span>
-              {(p.desc || p.badge) && <span className="sub">{p.badge && <b>{t[p.badge]}</b>}{p.desc?.[lang]}</span>}
+              {(p.desc || p.badge) && <span className="sub">{p.badge && <b>{t[p.badge]}</b>} {p.desc?.[lang]}</span>}
               <span className="price">{money(p.price)} {p.oldPrice && <s>{p.oldPrice.toFixed(3)}</s>}</span>
               <button type="button" className="round fill" onClick={() => add(p, c)} aria-label={`${t.add}: ${p.name[lang]}`}><Icon name="plus" size={20} /></button>
             </li>

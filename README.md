@@ -53,13 +53,13 @@ To put your own companies in, change `src/companies.js` and build. No other file
 <!-- about -->
 ## About
 
-A prototype of an app that brings the water delivery companies of Kuwait together, where you choose a company and a product and then follow the order, in Arabic and English. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The companies, products and prices all sit in one file, so anyone who builds on it puts their own data in place of the sample and the screens stay as they are.
+A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then follow the order. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The companies, products and prices all sit in one file, so anyone who builds on it puts their own data in place of the sample and the screens stay as they are.
 
 <div dir="rtl">
 
 ## عن الأداة
 
-نموذج لتطبيق يجمع شركات توصيل الماء في الكويت، تختار منه الشركة والمنتج ثم تتابع طلبك، بالعربية والإنجليزية.
+نموذج بالعربية والإنجليزية لتطبيق يجمع شركات توصيل الماء في الكويت، تختار منه الشركة والمنتج ثم تتابع طلبك.
 
 أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
 
