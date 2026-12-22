@@ -13,7 +13,7 @@ export const WORDS = {
     home: 'الرئيسية', orders: 'طلباتي', profile: 'حسابي', back: 'رجوع',
     rating: 'التقييم', reviews: 'تقييم', delivery: 'التوصيل', minOrder: 'أقل طلب', hours: 'ساعات العمل', call: 'الهاتف', area: 'المناطق', address: 'العنوان', certs: 'الشهادات',
     offer: 'عرض', new: 'جديد', bestSeller: 'الأكثر طلبا', add: 'أضف إلى السلة', kd: 'د.ك',
-    cart: 'السلة', empty: 'السلة فارغة', browse: 'تصفح الشركات', less: 'أنقص', more: 'زد', remove: 'احذف', promo: 'رمز الخصم', apply: 'استخدم', promoOn: 'خصم 10% بالرمز MAI10', promoBad: 'هذا الكود غير معروف',
+    cart: 'السلة', empty: 'السلة فارغة', browse: 'تصفح الشركات', less: 'أنقص', more: 'زد', remove: 'احذف', promo: 'رمز الخصم', apply: 'استخدم', promoOn: 'خصم 10% بالرمز MAI10', promoBad: 'هذا الرمز غير معروف',
     checkout: 'إتمام الطلب', deliverTo: 'عنوان التوصيل', payBy: 'طريقة الدفع', debitCard: 'بطاقة السحب الآلي', creditCard: 'بطاقة ائتمان', applePay: 'Apple Pay', cashOnDelivery: 'نقدا عند الاستلام',
     summary: 'ملخص الطلب', free: 'مجاني', discount: 'الخصم', total: 'المطلوب', earn: 'تكسب من هذا الطلب', place: 'أكد الطلب',
     placed: 'اكتمل الطلب', placedP: 'لو كان الطلب حقيقيا لوصل خلال 30 إلى 45 دقيقة، أما هنا فلم يرسل شيء.', orderNo: 'رقم الطلب', toHome: 'العودة إلى الرئيسية',
