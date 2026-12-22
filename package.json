@@ -2,11 +2,11 @@
   "name": "mai-water-app",
   "private": true,
   "version": "1.0.0",
-  "description": "MAI — Kuwait Water Delivery App",
+  "description": "MAI, a prototype of an app for ordering water in Kuwait",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --outDir docs --emptyOutDir",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -17,7 +17,7 @@
     "@vitejs/plugin-react": "^4.4.1",
     "vite": "^6.3.5"
   },
-  "author": "Ali AlEnezi (@SiteQ8)",
+  "author": "Ali AlEnezi",
   "license": "MIT",
-  "homepage": "https://siteq8.github.io/MAI"
+  "homepage": "https://siteq8.github.io/MAI/"
 }

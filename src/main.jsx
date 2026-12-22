@@ -1,9 +1,5 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
-import MAI from './MAI'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import MAI from './MAI.jsx';
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <MAI />
-  </React.StrictMode>
-)
+createRoot(document.getElementById('root')).render(<StrictMode><MAI /></StrictMode>);

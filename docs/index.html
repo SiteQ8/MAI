@@ -1,21 +1,57 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="theme-color" content="#0ea5e9" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>MAI | ماي — Kuwait Water Delivery</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%230369a1'/%3E%3C/linearGradient%3E%3Ccircle cx='60' cy='60' r='56' fill='url(%23g)'/%3E%3Cpath d='M60 22C60 22 38 48 38 65C38 78 48 88 60 88C72 88 82 78 82 65C82 48 60 22 60 22Z' fill='white' opacity='.9'/%3E%3Ctext x='60' y='64' text-anchor='middle' font-size='22' font-weight='900' fill='%230369a1'%3EMAI%3C/text%3E%3C/svg%3E" />
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <style>
-      * { margin: 0; padding: 0; box-sizing: border-box; }
-      body { font-family: 'Tajawal', sans-serif; background: #f8fafc; }
-      [dir="ltr"] body { font-family: 'Inter', 'Tajawal', sans-serif; }
-    </style>
-    <script type="module" crossorigin src="/MAI/assets/index-BhWAqxg4.js"></script>
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماي MAI | اطلب الماء من هاتفك</title>
+<meta name="description" content="نموذج لتطبيق يجمع شركات توصيل الماء في الكويت بالعربية والإنجليزية، والأسعار والتقييمات فيه بيانات تجريبية.">
+<meta name="theme-color" content="#fdfeff">
+<link rel="canonical" href="https://siteq8.github.io/MAI/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ماي MAI">
+<meta property="og:description" content="Order water from your phone: a prototype for Kuwait, in Arabic and English, with sample data.">
+<meta property="og:url" content="https://siteq8.github.io/MAI/">
+<link rel="icon" type="image/svg+xml" href="about/mark.svg">
+<link rel="stylesheet" href="assets/mai.css">
+<meta property="og:image" content="https://siteq8.github.io/MAI/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="about/guide.css">
+</head>
+<body>
+<div id="root"></div>
+<noscript><p>يحتاج ماي إلى JavaScript حتى يعمل. MAI needs JavaScript to run.</p></noscript>
+<script type="module" src="assets/mai.js"></script>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">ماي نموذج من عمل علي العنزي، والشركات التي تظهر فيه غير موجودة، وأسعارها وتقييماتها وعروضها بيانات تجريبية، والتطبيق لا يرسل طلبا ولا يأخذ مبلغا.</span><span data-l="en" lang="en" dir="ltr">MAI is a prototype by Ali AlEnezi. The companies in it do not exist, and their prices, ratings and offers are sample data. The app sends no order and takes no payment.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at=".hello .search" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم الشركة بالعربية أو الإنجليزية، فلا يبقى في القائمة إلا ما يطابقه.</span><span data-l="en" lang="en" dir="ltr">Type the name of a company, in English or Arabic, and the list keeps only what matches.</span></p></div>
+      <div class="sq-step" data-at=".cats" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأصناف</span><span data-l="en" lang="en" dir="ltr">Categories</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر ما تحتاج إليه، من القوارير إلى الفلاتر، فتبقى الشركات التي تبيعه.</span><span data-l="en" lang="en" dir="ltr">Choose what you need, from gallons to filters, and the companies that sell it stay.</span></p></div>
+      <div class="sq-step" data-at=".offers" hidden><h2><span data-l="ar" lang="ar" dir="rtl">العروض</span><span data-l="en" lang="en" dir="ltr">Offers</span></h2><p><span data-l="ar" lang="ar" dir="rtl">منتجات سعرها أقل من سعرها السابق، والضغط على العرض يفتح صفحة شركته.</span><span data-l="en" lang="en" dir="ltr">Products that cost less than they did. Press an offer to open the page of its company.</span></p></div>
+      <div class="sq-step" data-at=".firm" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الشركة</span><span data-l="en" lang="en" dir="ltr">A company</span></h2><p><span data-l="ar" lang="ar" dir="rtl">فيها التقييم ومدة التوصيل وعدد المنتجات، فاضغط عليها ثم أضف ما تريد إلى السلة.</span><span data-l="en" lang="en" dir="ltr">It shows the rating, the delivery time and the number of products. Press it, then add what you want to the cart.</span></p></div>
+      <div class="sq-step" data-at=".tabs" hidden><h2><span data-l="ar" lang="ar" dir="rtl">بقية الشاشات</span><span data-l="en" lang="en" dir="ltr">The other screens</span></h2><p><span data-l="ar" lang="ar" dir="rtl">من هنا ترى الشركات كلها وطلباتك السابقة وحسابك.</span><span data-l="en" lang="en" dir="ltr">From here you reach all the companies, your past orders and your profile.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="mai-notice" defer></script>
+<!-- /guide -->
+</body>
 </html>
