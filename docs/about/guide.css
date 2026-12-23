@@ -35,7 +35,7 @@ html[lang^='ar'] .sq:not([data-lang]) [data-l='en'], .sq[data-lang='ar'] [data-l
 .sq-notice::backdrop { background: var(--shade); }
 .sq-in { display: grid; gap: 14px; justify-items: start; padding: clamp(22px, 5vw, 36px); }
 .sq-in > img { display: block; width: 52px; height: 52px; }
-.sq-in h2, .sq-card h2 { font-family: 'Guide head', 'Guide text', serif; font-weight: 700; font-size: 1.875rem; line-height: 1.35; }
+.sq-in h2, .sq-card h2 { font-family: inherit; font-weight: 600; font-size: 1.875rem; line-height: 1.35; }
 .sq-in p, .sq-card p { color: var(--soft); }
 .sq-go { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin-top: 6px; }
 
