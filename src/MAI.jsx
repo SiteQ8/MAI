@@ -312,7 +312,6 @@ export default function MAI() {
       <main>
         <section className="intro">
           <h1>{t.title}</h1>
-          <p className="lead">{t.lead}</p>
           <p className="sample">{t.sample}</p>
           <div className="try"><h2>{t.tryH}</h2><ol>{t.tryIt.map((x) => <li key={x}>{x}</li>)}</ol></div>
         </section>

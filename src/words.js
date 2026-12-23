@@ -1,9 +1,8 @@
 export const WORDS = {
   ar: {
-    name: 'ماي', about: 'عن التطبيق', tour: 'جولة', code: 'GitHub', other: 'English',
+    name: 'ماي', about: 'كيف يعمل', tour: 'جولة', code: 'GitHub', other: 'English',
     title: 'اطلب الماء من هاتفك',
-    lead: 'ماي نموذج لتطبيق يجمع شركات توصيل الماء في الكويت، تختار منه الشركة والمنتج ثم تتابع طلبك.',
-    sample: 'الشركات والأسعار والتقييمات والعروض هنا كلها بيانات تجريبية، ولا يرسل أي طلب.',
+    sample: 'نموذج شركاته وأسعاره مختلقة، ولا يرسل منه طلب.',
     tryH: 'جرب فيه', tryIt: ['ادخل بالحساب المكتوب في الشاشة', 'اختر شركة وأضف منتجا إلى السلة', 'اكتب رمز الخصم MAI10 لتحصل على خصم 10%', 'أكمل الطلب واختر طريقة الدفع'],
     signIn: 'تسجيل الدخول', phone: 'رقم الهاتف', password: 'كلمة المرور', enter: 'دخول', entering: 'لحظة', hint: 'الحساب التجريبي مكتوب لك، ولا يحفظ الموقع شيئا مما تكتبه.',
     needBoth: 'اكتب رقم الهاتف وكلمة المرور', wrong: 'رقم الهاتف أو كلمة المرور غير صحيحة',
@@ -21,10 +20,9 @@ export const WORDS = {
     silver: 'عضوية فضية', toNext: 'المستوى التالي عند', notices: 'الإشعارات', out: 'خروج',
   },
   en: {
-    name: 'MAI', about: 'About', tour: 'Tour', code: 'GitHub', other: 'العربية',
+    name: 'MAI', about: 'How it works', tour: 'Tour', code: 'GitHub', other: 'العربية',
     title: 'Order water from your phone',
-    lead: 'MAI is a prototype of an app that brings the water delivery companies of Kuwait together. Choose a company and a product, then follow your order.',
-    sample: 'The companies, prices, ratings and offers here are all sample data, and no order is sent.',
+    sample: 'A prototype. Its companies and prices are made up, and no order is sent.',
     tryH: 'Try this', tryIt: ['Sign in with the account on the screen', 'Choose a company and add a product to the cart', 'Enter the code MAI10 for 10% off', 'Check out and choose how to pay'],
     signIn: 'Sign in', phone: 'Phone number', password: 'Password', enter: 'Sign in', entering: 'One moment', hint: 'The demo account is filled in for you, and nothing you type is kept.',
     needBoth: 'Enter the phone number and the password', wrong: 'The phone number or the password is wrong',
